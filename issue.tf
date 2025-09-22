@@ -13,7 +13,7 @@ terraform {
 provider "ibm" {
   ibmcloud_api_key      = var.ibmcloud_api_key
   region                = "eu-de"
-  provider_visibility   = "private"
+  visibility            = "private"
 }
 
 variable "ibmcloud_api_key" {
