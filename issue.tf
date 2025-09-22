@@ -50,7 +50,7 @@ variable "use_legacy_network_interface" {
 }
 
 resource "ibm_kms_key_rings" "key_ring" {
-  endpoint_type = "public"
+  endpoint_type = "private"
   instance_id   = var.kms_instance_id
   key_ring_id   = "key-ring-id"
 }
@@ -60,7 +60,7 @@ resource "ibm_kms_key" "key" {
   key_name      = "sample-key"
   key_ring_id   = ibm_kms_key_rings.key_ring.key_ring_id
   standard_key  = "false"
-  endpoint_type = "public"
+  endpoint_type = "private"
   force_delete  = "false"
 }
 
